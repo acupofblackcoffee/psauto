@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 環境変数(APIキー)
+.env
+
+# アップロードPDF・分析結果(ローカルデータ)
+data/
+output/
+
+# フロントエンド
+frontend/node_modules/
+frontend/dist/
+
+# macOS
+.DS_Store

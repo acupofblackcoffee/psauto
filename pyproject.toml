@@ -1,0 +1,27 @@
+[project]
+name = "psauto"
+version = "0.1.0"
+description = "文献間関係マッピングツール"
+requires-python = ">=3.11"
+dependencies = [
+    "litellm>=1.50.0",
+    "pydantic>=2.0",
+    "pypdf>=4.0",
+    "pdfplumber>=0.11",
+    "click>=8.0",
+    "python-dotenv>=1.0",
+    "rich>=13.0",
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.27",
+    "python-multipart>=0.0.9",
+]
+
+[project.scripts]
+psauto = "cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
